@@ -1,0 +1,20 @@
+{
+  "name": "nuxt-basic",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "mysql2": "^3.18.1",
+    "nuxt": "^4.2.2",
+    "vue": "^3.5.27",
+    "vue-router": "^4.6.4",
+    "vue3-easy-data-table": "^1.5.47",
+    "vue3-google-signin": "^2.1.1"
+  }
+}
